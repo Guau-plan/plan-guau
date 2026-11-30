@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Plan Guau",
+    "slug": "plan-guau",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#FFF9F2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.paulasszz.planguau"
+    },
+    "android": {
+      "package": "com.paulasszz.planguau"
+    }
+  }
+}
